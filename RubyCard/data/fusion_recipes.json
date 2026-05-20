@@ -1,0 +1,291 @@
+[
+  {
+    "id": "alpha_beast",
+    "components": [
+      { "match": "archetype", "value": "Beast" },
+      { "match": "archetype", "value": "Beast" },
+      { "match": "archetype", "value": "Beast" }
+    ],
+    "result": "alpha_beast"
+  },
+  {
+    "id": "arcane_burst",
+    "components": [
+      { "match": "kind", "value": "spell" },
+      { "match": "kind", "value": "spell" }
+    ],
+    "result": "arcane_burst"
+  },
+  {
+    "id": "arcane_overlord",
+    "components": [
+      { "match": "kind", "value": "spell" },
+      { "match": "kind", "value": "spell" },
+      { "match": "kind", "value": "spell" }
+    ],
+    "result": "arcane_overlord"
+  },
+  {
+    "id": "archmage_supreme",
+    "components": [
+      { "match": "archetype", "value": "Mage" },
+      { "match": "archetype", "value": "Mage" },
+      { "match": "archetype", "value": "Mage" }
+    ],
+    "result": "archmage_supreme"
+  },
+  {
+    "id": "blaze_beast",
+    "components": [
+      { "match": "type", "value": "fire" },
+      { "match": "archetype", "value": "Beast" }
+    ],
+    "result": "blaze_beast"
+  },
+  {
+    "id": "burrow_brute",
+    "components": [
+      { "match": "type", "value": "earth" },
+      { "match": "archetype", "value": "Beast" }
+    ],
+    "result": "burrow_brute"
+  },
+  {
+    "id": "common_colossus",
+    "components": [
+      { "match": "rarity", "value": "common" },
+      { "match": "rarity", "value": "common" },
+      { "match": "rarity", "value": "common" }
+    ],
+    "result": "common_colossus"
+  },
+  {
+    "id": "crystal_golem",
+    "components": [
+      { "match": "type", "value": "earth" },
+      { "match": "type", "value": "ice" }
+    ],
+    "result": "crystal_golem"
+  },
+  {
+    "id": "dark_assassin_fusion",
+    "components": [
+      { "match": "type", "value": "dark" },
+      { "match": "archetype", "value": "Assassin" }
+    ],
+    "result": "shadow_blade"
+  },
+  {
+    "id": "double_epic_fusion",
+    "components": [
+      { "match": "rarity", "value": "epic" },
+      { "match": "rarity", "value": "epic" }
+    ],
+    "result": "mythic_titan"
+  },
+  {
+    "id": "double_rare",
+    "components": [
+      { "match": "rarity", "value": "rare" },
+      { "match": "rarity", "value": "rare" }
+    ],
+    "result": "royal_champion"
+  },
+  {
+    "id": "double_spell_fusion",
+    "components": [
+      { "match": "kind", "value": "spell" },
+      { "match": "kind", "value": "spell" }
+    ],
+    "result": "arcane_burst"
+  },
+  {
+    "id": "earth_beast_fusion",
+    "components": [
+      { "match": "type", "value": "earth" },
+      { "match": "archetype", "value": "Beast" }
+    ],
+    "result": "burrow_brute"
+  },
+  {
+    "id": "earth_goblin_fusion",
+    "components": [
+      { "match": "type", "value": "earth" },
+      { "match": "name", "value": "Goblin Grunt" }
+    ],
+    "result": "stone_goblin"
+  },
+  {
+    "id": "earth_ice_fusion",
+    "components": [
+      { "match": "type", "value": "earth" },
+      { "match": "type", "value": "ice" }
+    ],
+    "result": "crystal_golem"
+  },
+  {
+    "id": "earth_spell_fusion",
+    "components": [
+      { "match": "type", "value": "earth" },
+	  { "match": "type", "value": "dark" },
+      { "match": "kind", "value": "spell" }
+    ],
+    "result": "obliterator_golem"
+  },
+  {
+    "id": "electric_beast_double",
+    "components": [
+      { "match": "type", "value": "electric" },
+      { "match": "archetype", "value": "Beast" }
+    ],
+    "result": "thunder_fang"
+  },
+  {
+    "id": "electric_wind_fusion",
+    "components": [
+      { "match": "type", "value": "electric" },
+      { "match": "type", "value": "wind" }
+    ],
+    "result": "storm_rider"
+  },
+  {
+    "id": "fire_beast_fusion",
+    "components": [
+      { "match": "type", "value": "fire" },
+      { "match": "archetype", "value": "Beast" }
+    ],
+    "result": "blaze_beast"
+  },
+  {
+    "id": "fire_spell_fusion",
+    "components": [
+      { "match": "type", "value": "fire" },
+      { "match": "kind", "value": "spell" }
+    ],
+    "result": "flame_enchanter"
+  },
+  {
+    "id": "frost_serpent",
+    "components": [
+      { "match": "type", "value": "water" },
+      { "match": "type", "value": "ice" }
+    ],
+    "result": "frost_serpent"
+  },
+  {
+    "id": "ice_golem_fusion",
+    "components": [
+      { "match": "type", "value": "ice" },
+      { "match": "archetype", "value": "Golem" }
+    ],
+    "result": "glacier_guardian"
+  },
+  {
+    "id": "ice_spirit_fusion",
+    "components": [
+      { "match": "archetype", "value": "Spirit" },
+      { "match": "type", "value": "ice" }
+    ],
+    "result": "frozen_wraith"
+  },
+  {
+    "id": "light_dark_fusion",
+    "components": [
+      { "match": "type", "value": "light" },
+      { "match": "type", "value": "dark" }
+    ],
+    "result": "twilight_avatar"
+  },
+  {
+    "id": "rare_plus_common",
+    "components": [
+      { "match": "rarity", "value": "rare" },
+      { "match": "rarity", "value": "common" }
+    ],
+    "result": "elite_soldier"
+  },
+  {
+    "id": "rare_spell_monster",
+    "components": [
+      { "match": "rarity", "value": "rare" },
+      { "match": "kind", "value": "spell" }
+    ],
+    "result": "elite_enchanter"
+  },
+  {
+    "id": "shadow_hawk",
+    "components": [
+      { "match": "type", "value": "dark" },
+      { "match": "type", "value": "wind" }
+    ],
+    "result": "shadow_hawk"
+  },
+  {
+    "id": "spell_monster_spell",
+    "components": [
+      { "match": "kind", "value": "spell" },
+      { "match": "kind", "value": "monster" },
+      { "match": "kind", "value": "spell" }
+    ],
+    "result": "empowered_monster"
+  },
+  {
+    "id": "steam_elemental",
+    "components": [
+      { "match": "type", "value": "water" },
+      { "match": "type", "value": "fire" }
+    ],
+    "result": "steam_elemental"
+  },
+  {
+    "id": "triple_elemental",
+    "components": [
+      { "match": "type", "value": "fire" },
+      { "match": "type", "value": "water" },
+      { "match": "type", "value": "wind" }
+    ],
+    "result": "primal_elemental"
+  },
+  {
+    "id": "triple_fire_imp",
+    "components": [
+      { "match": "name", "value": "Fire Imp" },
+      { "match": "name", "value": "Fire Imp" },
+      { "match": "name", "value": "Flame Mage" }
+    ],
+    "result": "fire_lord"
+  },
+    {
+    "id": "electric_thunder_lord",
+    "components": [
+      { "match": "name", "value": "Thunder Fang" },
+      { "match": "name", "value": "Thunder Ogre" }
+      
+    ],
+    "result": "thunder_lord"
+  },
+  {
+    "id": "water_beast_fusion",
+    "components": [
+      { "match": "type", "value": "water" },
+      { "match": "archetype", "value": "Beast" }
+    ],
+    "result": "tidal_hunter"
+  },
+  {
+    "id": "wind_knight_fusion",
+    "components": [
+      { "match": "type", "value": "wind" },
+      { "match": "archetype", "value": "Knight" }
+    ],
+    "result": "sky_paladin"
+  },
+  {
+    "id": "wind_scout_fusion",
+    "components": [
+      { "match": "type", "value": "wind" },
+      { "match": "archetype", "value": "Scout" }
+    ],
+    "result": "sky_tracker"
+  }
+]

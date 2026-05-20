@@ -1,0 +1,441 @@
+[
+  {
+    "id": "goblin_grunt",
+    "name": "Goblin Grunt",
+    "type": "earth",
+    "attack": 18,
+    "defense": 12,
+    "rarity": "common",
+    "effect": "No effect.",
+    "archetype": "Goblin",
+    "kind": "monster"
+  },
+  {
+    "id": "stone_guardian",
+    "name": "Stone Guardian",
+    "type": "earth",
+    "attack": 22,
+    "defense": 30,
+    "rarity": "rare",
+    "effect": "Solid defender.",
+    "archetype": "Guardian",
+    "kind": "monster"
+  },
+  {
+    "id": "fire_imp",
+    "name": "Fire Imp",
+    "type": "fire",
+    "attack": 15,
+    "defense": 10,
+    "rarity": "common",
+    "effect": "No effect.",
+    "archetype": "Imp",
+    "kind": "monster"
+  },
+  {
+    "id": "flame_mage",
+    "name": "Flame Mage",
+    "type": "fire",
+    "attack": 28,
+    "defense": 20,
+    "rarity": "rare",
+    "effect": "No effect.",
+    "archetype": "Mage",
+    "kind": "monster"
+  },
+  {
+    "id": "ancient_dragon",
+    "name": "Ancient Dragon",
+    "type": "wind",
+    "attack": 50,
+    "defense": 45,
+    "rarity": "legendary",
+    "effect": "No effect.",
+    "archetype": "Dragon",
+    "kind": "monster"
+  },
+
+  {
+    "id": "healing_spell",
+    "name": "Healing Spell",
+    "type": "light",
+    "attack": 0,
+    "defense": 0,
+    "rarity": "common",
+    "effect": "Spell used for fusion.",
+    "archetype": "Spell",
+    "kind": "spell"
+  },
+  {
+  "id": "shatter_spell",
+  "name": "Shatter Spell",
+  "type": "dark",
+  "attack": 0,
+  "defense": 0,
+  "rarity": "rare",
+  "effect": "Destroy opponents enemy monster.",
+  "archetype": "Spell",
+  "kind": "spell"
+},
+
+  {
+    "id": "power_boost",
+    "name": "Power Boost",
+    "type": "light",
+    "attack": 0,
+    "defense": 0,
+    "rarity": "rare",
+    "effect": "Spell used for fusion.",
+    "archetype": "Spell",
+    "kind": "spell"
+  },
+
+  {
+    "id": "water_sprite",
+    "name": "Water Sprite",
+    "type": "water",
+    "attack": 14,
+    "defense": 16,
+    "rarity": "common",
+    "effect": "No effect.",
+    "archetype": "Sprite",
+    "kind": "monster"
+  },
+  {
+    "id": "tidal_serpent",
+    "name": "Tidal Serpent",
+    "type": "water",
+    "attack": 26,
+    "defense": 28,
+    "rarity": "rare",
+    "effect": "No effect.",
+    "archetype": "Serpent",
+    "kind": "monster"
+  },
+
+  {
+    "id": "shadow_rat",
+    "name": "Shadow Rat",
+    "type": "dark",
+    "attack": 12,
+    "defense": 8,
+    "rarity": "common",
+    "effect": "No effect.",
+    "archetype": "Beast",
+    "kind": "monster"
+  },
+  {
+    "id": "night_stalker",
+    "name": "Night Stalker",
+    "type": "dark",
+    "attack": 30,
+    "defense": 18,
+    "rarity": "rare",
+    "effect": "No effect.",
+    "archetype": "Assassin",
+    "kind": "monster"
+  },
+
+  {
+    "id": "ice_spirit",
+    "name": "Ice Spirit",
+    "type": "ice",
+    "attack": 16,
+    "defense": 20,
+    "rarity": "common",
+    "effect": "No effect.",
+    "archetype": "Spirit",
+    "kind": "monster"
+  },
+  {
+    "id": "frost_golem",
+    "name": "Frost Golem",
+    "type": "ice",
+    "attack": 24,
+    "defense": 32,
+    "rarity": "rare",
+    "effect": "No effect.",
+    "archetype": "Golem",
+    "kind": "monster"
+  },
+
+  {
+    "id": "spark_mouse",
+    "name": "Spark Mouse",
+    "type": "electric",
+    "attack": 17,
+    "defense": 9,
+    "rarity": "common",
+    "effect": "No effect.",
+    "archetype": "Beast",
+    "kind": "monster"
+  },
+  {
+    "id": "storm_wolf",
+    "name": "Storm Wolf",
+    "type": "electric",
+    "attack": 32,
+    "defense": 22,
+    "rarity": "rare",
+    "effect": "No effect.",
+    "archetype": "Beast",
+    "kind": "monster"
+  },
+
+  {
+    "id": "earth_shield",
+    "name": "Earth Shield",
+    "type": "earth",
+    "attack": 0,
+    "defense": 0,
+    "rarity": "common",
+    "effect": "Spell used for fusion.",
+    "archetype": "Spell",
+    "kind": "spell"
+  },
+  {
+    "id": "flame_burst",
+    "name": "Flame Burst",
+    "type": "fire",
+    "attack": 0,
+    "defense": 0,
+    "rarity": "common",
+    "effect": "Spell used for fusion.",
+    "archetype": "Spell",
+    "kind": "spell"
+  },
+
+  {
+    "id": "wind_scout",
+    "name": "Wind Scout",
+    "type": "wind",
+    "attack": 20,
+    "defense": 14,
+    "rarity": "common",
+    "effect": "No effect.",
+    "archetype": "Scout",
+    "kind": "monster"
+  },
+  {
+    "id": "sky_knight",
+    "name": "Sky Knight",
+    "type": "wind",
+    "attack": 34,
+    "defense": 26,
+    "rarity": "epic",
+    "effect": "No effect.",
+    "archetype": "Knight",
+    "kind": "monster"
+  },
+
+  {
+    "id": "abyss_mage",
+    "name": "Abyss Mage",
+    "type": "dark",
+    "attack": 38,
+    "defense": 24,
+    "rarity": "epic",
+    "effect": "No effect.",
+    "archetype": "Mage",
+    "kind": "monster"
+  },
+  {
+  "id": "ember_hound",
+  "name": "Ember Hound",
+  "type": "fire",
+  "attack": 19,
+  "defense": 11,
+  "rarity": "common",
+  "effect": "No effect.",
+  "archetype": "Beast",
+  "kind": "monster"
+},
+{
+  "id": "inferno_giant",
+  "name": "Inferno Giant",
+  "type": "fire",
+  "attack": 36,
+  "defense": 28,
+  "rarity": "epic",
+  "effect": "No effect.",
+  "archetype": "Giant",
+  "kind": "monster"
+},
+{
+  "id": "bubble_mage",
+  "name": "Bubble Mage",
+  "type": "water",
+  "attack": 13,
+  "defense": 17,
+  "rarity": "common",
+  "effect": "No effect.",
+  "archetype": "Mage",
+  "kind": "monster"
+},
+{
+  "id": "krakenling",
+  "name": "Krakenling",
+  "type": "water",
+  "attack": 28,
+  "defense": 30,
+  "rarity": "rare",
+  "effect": "No effect.",
+  "archetype": "Beast",
+  "kind": "monster"
+},
+{
+  "id": "snow_fox",
+  "name": "Snow Fox",
+  "type": "ice",
+  "attack": 15,
+  "defense": 14,
+  "rarity": "common",
+  "effect": "No effect.",
+  "archetype": "Beast",
+  "kind": "monster"
+},
+{
+  "id": "glacier_titan",
+  "name": "Glacier Titan",
+  "type": "ice",
+  "attack": 40,
+  "defense": 38,
+  "rarity": "epic",
+  "effect": "No effect.",
+  "archetype": "Golem",
+  "kind": "monster"
+},
+{
+  "id": "volt_sparrow",
+  "name": "Volt Sparrow",
+  "type": "electric",
+  "attack": 18,
+  "defense": 10,
+  "rarity": "common",
+  "effect": "No effect.",
+  "archetype": "Bird",
+  "kind": "monster"
+},
+{
+  "id": "thunder_ogre",
+  "name": "Thunder Ogre",
+  "type": "electric",
+  "attack": 33,
+  "defense": 27,
+  "rarity": "rare",
+  "effect": "No effect.",
+  "archetype": "Ogre",
+  "kind": "monster"
+},
+{
+  "id": "breeze_fox",
+  "name": "Breeze Fox",
+  "type": "wind",
+  "attack": 16,
+  "defense": 12,
+  "rarity": "common",
+  "effect": "No effect.",
+  "archetype": "Beast",
+  "kind": "monster"
+},
+{
+  "id": "tempest_drake",
+  "name": "Tempest Drake",
+  "type": "wind",
+  "attack": 37,
+  "defense": 29,
+  "rarity": "epic",
+  "effect": "No effect.",
+  "archetype": "Dragon",
+  "kind": "monster"
+},
+{
+  "id": "voidling",
+  "name": "Voidling",
+  "type": "dark",
+  "attack": 14,
+  "defense": 9,
+  "rarity": "common",
+  "effect": "No effect.",
+  "archetype": "Aberration",
+  "kind": "monster"
+},
+{
+  "id": "dread_knight",
+  "name": "Dread Knight",
+  "type": "dark",
+  "attack": 39,
+  "defense": 31,
+  "rarity": "epic",
+  "effect": "No effect.",
+  "archetype": "Knight",
+  "kind": "monster"
+},
+{
+  "id": "mud_crawler",
+  "name": "Mud Crawler",
+  "type": "earth",
+  "attack": 12,
+  "defense": 18,
+  "rarity": "common",
+  "effect": "No effect.",
+  "archetype": "Beast",
+  "kind": "monster"
+},
+{
+  "id": "terra_colossus",
+  "name": "Terra Colossus",
+  "type": "earth",
+  "attack": 42,
+  "defense": 44,
+  "rarity": "legendary",
+  "effect": "No effect.",
+  "archetype": "Giant",
+  "kind": "monster"
+},
+{
+  "id": "aqua_blessing",
+  "name": "Aqua Blessing",
+  "type": "water",
+  "attack": 0,
+  "defense": 0,
+  "rarity": "common",
+  "effect": "Spell used for fusion.",
+  "archetype": "Spell",
+  "kind": "spell"
+},
+{
+  "id": "ice_shard",
+  "name": "Ice Shard",
+  "type": "ice",
+  "attack": 0,
+  "defense": 0,
+  "rarity": "common",
+  "effect": "Spell used for fusion.",
+  "archetype": "Spell",
+  "kind": "spell"
+},
+{
+  "id": "storm_charge",
+  "name": "Storm Charge",
+  "type": "electric",
+  "attack": 0,
+  "defense": 0,
+  "rarity": "rare",
+  "effect": "Spell used for fusion.",
+  "archetype": "Spell",
+  "kind": "spell"
+},
+{
+  "id": "wind_barrier",
+  "name": "Wind Barrier",
+  "type": "wind",
+  "attack": 0,
+  "defense": 0,
+  "rarity": "common",
+  "effect": "Spell used for fusion.",
+  "archetype": "Spell",
+  "kind": "spell"
+}
+
+]
